@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\my pc\\source\\repos\\ASP.net\\ASP Core Web API CRUD (Fetch)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2100159D-FDCA-4172-AF9D-F50E057860E0}|ASP Core Web API CRUD (Fetch).csproj|c:\\users\\my pc\\source\\repos\\asp.net\\asp core web api crud (fetch)\\controllers\\web_apicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2100159D-FDCA-4172-AF9D-F50E057860E0}|ASP Core Web API CRUD (Fetch).csproj|solutionrelative:controllers\\web_apicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2100159D-FDCA-4172-AF9D-F50E057860E0}|ASP Core Web API CRUD (Fetch).csproj|c:\\users\\my pc\\source\\repos\\asp.net\\asp core web api crud (fetch)\\views\\web_api\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2100159D-FDCA-4172-AF9D-F50E057860E0}|ASP Core Web API CRUD (Fetch).csproj|solutionrelative:views\\web_api\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2100159D-FDCA-4172-AF9D-F50E057860E0}|ASP Core Web API CRUD (Fetch).csproj|c:\\users\\my pc\\source\\repos\\asp.net\\asp core web api crud (fetch)\\views\\web_api\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2100159D-FDCA-4172-AF9D-F50E057860E0}|ASP Core Web API CRUD (Fetch).csproj|solutionrelative:views\\web_api\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2100159D-FDCA-4172-AF9D-F50E057860E0}|ASP Core Web API CRUD (Fetch).csproj|c:\\users\\my pc\\source\\repos\\asp.net\\asp core web api crud (fetch)\\views\\web_api\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2100159D-FDCA-4172-AF9D-F50E057860E0}|ASP Core Web API CRUD (Fetch).csproj|solutionrelative:views\\web_api\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2100159D-FDCA-4172-AF9D-F50E057860E0}|ASP Core Web API CRUD (Fetch).csproj|c:\\users\\my pc\\source\\repos\\asp.net\\asp core web api crud (fetch)\\views\\web_api\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2100159D-FDCA-4172-AF9D-F50E057860E0}|ASP Core Web API CRUD (Fetch).csproj|solutionrelative:views\\web_api\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2100159D-FDCA-4172-AF9D-F50E057860E0}|ASP Core Web API CRUD (Fetch).csproj|c:\\users\\my pc\\source\\repos\\asp.net\\asp core web api crud (fetch)\\views\\web_api\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2100159D-FDCA-4172-AF9D-F50E057860E0}|ASP Core Web API CRUD (Fetch).csproj|solutionrelative:views\\web_api\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2100159D-FDCA-4172-AF9D-F50E057860E0}|ASP Core Web API CRUD (Fetch).csproj|c:\\users\\my pc\\source\\repos\\asp.net\\asp core web api crud (fetch)\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2100159D-FDCA-4172-AF9D-F50E057860E0}|ASP Core Web API CRUD (Fetch).csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2100159D-FDCA-4172-AF9D-F50E057860E0}|ASP Core Web API CRUD (Fetch).csproj|c:\\users\\my pc\\source\\repos\\asp.net\\asp core web api crud (fetch)\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2100159D-FDCA-4172-AF9D-F50E057860E0}|ASP Core Web API CRUD (Fetch).csproj|solutionrelative:models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\my pc\\source\\repos\\ASP.net\\ASP Core Web API CRUD (Fetch)\\Views\\WEB_API\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\WEB_API\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\my pc\\source\\repos\\ASP.net\\ASP Core Web API CRUD (Fetch)\\Views\\WEB_API\\Delete.cshtml",
+              "RelativeToolTip": "Views\\WEB_API\\Delete.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwAgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T22:33:44.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\my pc\\source\\repos\\ASP.net\\ASP Core Web API CRUD (Fetch)\\Views\\WEB_API\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\WEB_API\\Details.cshtml",
+              "ToolTip": "C:\\Users\\my pc\\source\\repos\\ASP.net\\ASP Core Web API CRUD (Fetch)\\Views\\WEB_API\\Details.cshtml",
+              "RelativeToolTip": "Views\\WEB_API\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T22:11:36.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\my pc\\source\\repos\\ASP.net\\ASP Core Web API CRUD (Fetch)\\Views\\WEB_API\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\WEB_API\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\my pc\\source\\repos\\ASP.net\\ASP Core Web API CRUD (Fetch)\\Views\\WEB_API\\Edit.cshtml",
+              "RelativeToolTip": "Views\\WEB_API\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T21:57:18.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\my pc\\source\\repos\\ASP.net\\ASP Core Web API CRUD (Fetch)\\Views\\WEB_API\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\WEB_API\\Create.cshtml",
+              "ToolTip": "C:\\Users\\my pc\\source\\repos\\ASP.net\\ASP Core Web API CRUD (Fetch)\\Views\\WEB_API\\Create.cshtml",
+              "RelativeToolTip": "Views\\WEB_API\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-09T23:58:17.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\my pc\\source\\repos\\ASP.net\\ASP Core Web API CRUD (Fetch)\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\my pc\\source\\repos\\ASP.net\\ASP Core Web API CRUD (Fetch)\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwBoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T23:43:11.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\my pc\\source\\repos\\ASP.net\\ASP Core Web API CRUD (Fetch)\\Views\\WEB_API\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\WEB_API\\Index.cshtml",
+              "ToolTip": "C:\\Users\\my pc\\source\\repos\\ASP.net\\ASP Core Web API CRUD (Fetch)\\Views\\WEB_API\\Index.cshtml",
+              "RelativeToolTip": "Views\\WEB_API\\Index.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwBYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-09T23:29:04.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WEB_APIController.cs",
+              "DocumentMoniker": "C:\\Users\\my pc\\source\\repos\\ASP.net\\ASP Core Web API CRUD (Fetch)\\Controllers\\WEB_APIController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WEB_APIController.cs",
+              "ToolTip": "C:\\Users\\my pc\\source\\repos\\ASP.net\\ASP Core Web API CRUD (Fetch)\\Controllers\\WEB_APIController.cs",
+              "RelativeToolTip": "Controllers\\WEB_APIController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T23:19:36.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\my pc\\source\\repos\\ASP.net\\ASP Core Web API CRUD (Fetch)\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "Models\\Student.cs",
+              "ToolTip": "C:\\Users\\my pc\\source\\repos\\ASP.net\\ASP Core Web API CRUD (Fetch)\\Models\\Student.cs",
+              "RelativeToolTip": "Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T23:18:35.7Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

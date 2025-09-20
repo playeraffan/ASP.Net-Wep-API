@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\ASP Core Web API CRUD (Fetch).props" />
+</Project>
